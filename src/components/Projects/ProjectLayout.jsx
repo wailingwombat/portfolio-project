@@ -457,7 +457,8 @@ export default function ProjectLayout({ project, setActiveTab }) {
       </div>
 
       {/* Main Content */}
-      <div className="lg:pr-64 xl:pl-24">
+      {/* Extra left padding at xl keeps the fixed Back button clear of the content */}
+      <div className="lg:pr-64 xl:pl-36 2xl:pl-24">
       {/* Back Button / Breadcrumb */}
       <div className="fixed left-8 top-25 hidden xl:block">
         <Button

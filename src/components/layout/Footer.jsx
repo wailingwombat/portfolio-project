@@ -1,9 +1,14 @@
+import { useState, useEffect } from 'react';
 import { useTheme } from '@/contexts/ThemeContext';
 import ThemeToggle from '@/components/ui/ThemeToggle';
 import Wombat from '@/components/ui/Wombat';
 
 export default function Footer() {
   const { darkMode, setDarkMode } = useTheme();
+
+  // Pages are built ahead of time, so set the real year in the browser
+  const [year, setYear] = useState(2026);
+  useEffect(() => setYear(new Date().getFullYear()), []);
 
   return (
     <footer className="bg-[#000000] text-white py-12">
@@ -52,7 +57,7 @@ export default function Footer() {
           <div className="flex flex-col items-center gap 4"><ThemeToggle /></div>
         </div>
         <div className="text-center mt-8 text-sm text-gray-400">
-          © {new Date().getFullYear()} Designed & Developed by Anna Nguyen
+          © {year} Designed & Developed by Anna Nguyen
         </div>
       </div>
     </footer>

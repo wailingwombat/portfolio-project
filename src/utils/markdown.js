@@ -6,17 +6,11 @@ import React from 'react';
 import Image from 'next/image';
 
 export function MarkdownContent({ children }) {
-  // Create a closure to track the first few images
-  const imageTracker = React.useMemo(() => {
-    let imageCount = 0;
-    return {
-      isFirstImage: () => {
-        imageCount++;
-        // Add priority to first 3 images to cover LCP variations
-        return imageCount <= 3;
-      }
-    };
-  }, []);
+  // Load the first 3 images early. Reading them from the text, rather than
+  // counting during render, gives the same answer on the server and in the browser.
+  const priorityImages = [...String(children).matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)]
+    .slice(0, 3)
+    .map((match) => match[1]);
 
   return (
     <ReactMarkdown
@@ -39,7 +33,7 @@ export function MarkdownContent({ children }) {
           if (hasOnlyImage) {
             // Create a figure element for the image
             const imgNode = node.children[0];
-            const isFirstImage = imageTracker.isFirstImage();
+            const isFirstImage = priorityImages.includes(imgNode.properties.src);
             
             return (
               <figure className="my-8">
@@ -108,7 +102,7 @@ export function MarkdownContent({ children }) {
         },
         // Customize image with caption
         img: ({ node, alt, src, ...props }) => {
-          const isFirstImage = imageTracker.isFirstImage();
+          const isFirstImage = priorityImages.includes(src);
           
           return (
             <figure className="my-8">
