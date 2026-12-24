@@ -64,17 +64,7 @@ export default function ProjectCard({ project, onClick }) {
             <span className={`text-sm ${
               darkMode ? "text-gray-400" : "text-gray-600"
             }`}>
-              {project.timeline}
-            </span>
-            <span className={`text-sm ${
-              darkMode ? "text-gray-400" : "text-gray-600"
-            }`}>
-              •
-            </span>
-            <span className={`text-sm ${
-              darkMode ? "text-gray-400" : "text-gray-600"
-            }`}>
-              {project.role}
+              {project.timeline}, {project.role}
             </span>
           </div>
         </div>

@@ -52,10 +52,8 @@ export default function BlogLayout({
             <div className={`flex items-center justify-between ${
               darkMode ? 'text-gray-400' : 'text-gray-600'
             }`}>
-              <div className="flex items-center space-x-4">
-                <time dateTime={date}>{date}</time>
-                <span>•</span>
-                <span>{readingTime}</span>
+              <div>
+                <time dateTime={date}>{date}</time>, {readingTime}
               </div>
               
               {/* Font Controls */}
