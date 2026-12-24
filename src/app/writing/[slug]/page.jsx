@@ -1,9 +1,10 @@
 'use client'
+import { use } from 'react';
 import { useTheme } from '@/contexts/ThemeContext';
 
 export default function WritingPost({ params }) {
   const { darkMode } = useTheme();
-  const { slug } = params;
+  const { slug } = use(params);
 
   return (
     <div className={`min-h-screen ${darkMode ? 'bg-[#1A1A1A]' : 'bg-white'}`}>
