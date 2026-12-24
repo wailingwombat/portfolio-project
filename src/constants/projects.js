@@ -16,11 +16,22 @@ export const projects = [
     companyColor: '#0F62FE',
     image: thumbnailPhoto1.src,
     imageFallback: thumbnailPhoto1Fallback.src,
-    timeline: '2022 - Present',
+    timeline: '2022 - 2025',
     role: 'Lead Product Designer',
     team: 'User researcher, product owner, and 2 developers',
 
     contentSections: [
+      {
+        id: 'outcome',
+        type: 'text-with-stats',
+        title: 'Impact',
+        content: 'There was a reduction in complaints of over surveying with new modal design changes.',
+        stats: [
+          { value: '350+', label: 'Active Teams Supported' },
+          { value: '83%', label: 'Users said it directly affected roadmap planning' },
+          { value: '35%', label: 'Reduction in surveys shown to users' }
+        ]
+      },
       {
         id: 'challenge-internal-metrics',
         type: 'text-with-image',
@@ -68,7 +79,7 @@ export const projects = [
         items: [
           {
             image: '/images/projects/dashboard-survey/vote_logo.png',
-            description: 'I created new patterns for the Carbon Library. NPS sI redesigned the logo to align with internal branding guidelines.cale and star rating.',
+            description: 'I redesigned the logo to align with internal branding guidelines.',
             alt: 'Vote logo pattern for Carbon Library.'
           },
           {
@@ -104,17 +115,6 @@ export const projects = [
         image: '/images/projects/dashboard-survey/language_iterations.png',
         alt: 'Survey modal with flexible design and language compatibility.'
       },
-      {
-        id: 'outcome',
-        type: 'text-with-stats',
-        title: 'Impact',
-        content: 'There was a reduction in complaints of over surveying with new modal design changes.',
-        stats: [
-          { value: '350+', label: 'Active Teams Supported' },
-          { value: '83%', label: 'Users said it directly affected roadmap planning' },
-          { value: '35%', label: 'Reduction in surveys shown to users' }
-        ]
-      },
     ]
   },
   {
@@ -130,6 +130,16 @@ export const projects = [
     team: '1 PM, 3 Engineers, 10 Content Writers',
 
     contentSections: [
+      {
+        id: 'outcome',
+        type: 'text-with-stats',
+        title: 'Impact',
+        content: 'Significantly reduced tickets for basic IT issues and the project was a successful testing ground and was the launch point for a full chatbot on the support website.',
+        stats: [
+          { value: '18.7', label: 'Increase in NPS' },
+          { value: '38%', label: 'Reduction in simple Support Tickets' }
+        ]
+      },
       {
         id: 'support-agent-overwhelmed',
         type: 'text-with-image',
@@ -342,16 +352,6 @@ export const projects = [
         },
         alt: 'Coordination across teams for chatbot launch.'
       },
-      {
-        id: 'outcome',
-        type: 'text-with-stats',
-        title: 'Impact',
-        content: 'Significantly reduced tickets for basic IT issues and the project was a successful testing ground and was the launch point for a full chatbot on the support website.',
-        stats: [
-          { value: '18.7', label: 'Increase in NPS' },
-          { value: '38%', label: 'Reduction in simple Support Tickets' }
-        ]
-      },
     ]
   },
   {
@@ -367,6 +367,17 @@ export const projects = [
     team: '2 Designers, 1 PM, 4 Engineers',
 
     contentSections: [
+      {
+        id: 'outcome',
+        type: 'text-with-stats',
+        title: 'Impact',
+        content: 'The migration process was completed with minimal disruption to daily operations.',
+        stats: [
+          { value: '300,000', label: 'Employees migrated' },
+          { value: '↗', label: 'Productivity increase using modern email' },
+          { value: '↗', label: 'NPS points' }
+        ]
+      },
       {
         id: 'migrate-many',
         type: 'text-only',
@@ -518,17 +529,6 @@ export const projects = [
         },
         alt: 'Coordination diagram for large scale migration.'
       },
-      {
-        id: 'outcome',
-        type: 'text-with-stats',
-        title: 'Impact',
-        content: 'The migration process was completed with minimal disruption to daily operations.',
-        stats: [
-          { value: '300,000', label: 'Employees migrated' },
-          { value: '↗', label: 'Productivity increase using modern email' },
-          { value: '↗', label: 'NPS points' }
-        ]
-      }
     ]
   },
   {
@@ -544,6 +544,17 @@ export const projects = [
     team: '5 Designers, 1 PM, 10 cross functional team',
 
     contentSections: [
+      {
+        id: 'outcome',
+        type: 'text-with-stats',
+        title: 'Impact',
+        content: 'The redesigned blockchain platform significantly improved developer onboarding experience.',
+        stats: [
+          { value: '16k', label: 'In views' },
+          { value: '50%', label: 'Engagement increase' },
+          { value: '↗', label: 'In NPS score' }
+        ]
+      },
       {
         id: 'challenge-scale-metrics',
         type: 'text-only',
@@ -685,17 +696,6 @@ export const projects = [
         },
         alt: 'Improved homepage and trial clickthrough for IBM Blockchain.'
       },
-      {
-        id: 'outcome',
-        type: 'text-with-stats',
-        title: 'Impact',
-        content: 'The redesigned blockchain platform significantly improved developer onboarding experience.',
-        stats: [
-          { value: '16k', label: 'In views' },
-          { value: '50%', label: 'Engagement increase' },
-          { value: '↗', label: 'In NPS score' }
-        ]
-      }
     ]
   }
 ];

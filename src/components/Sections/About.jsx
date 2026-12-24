@@ -110,10 +110,10 @@ export default function About() {
       platform: "linkedin"
     },
     {
-      name: "Maddie Bar",
+      name: "Maddy Barr",
       role: "Designer",
       company: "IBM",
-      url: "https://www.linkedin.com/in/barr-madison/",
+      url: "https://www.linkedin.com/in/maddybarr/",
       platform: "linkedin"
     },
     {
@@ -201,6 +201,11 @@ export default function About() {
         <div className="w-full md:w-1/2">
           <div className={`${darkMode ? "bg-[#3A3F42]" : "bg-white"} rounded-lg p-8 shadow-sm`}>
             <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
+              I'm a Senior Product Designer at Plural, where I design for developers. 
+              I specialize in fostering cross-functional teamwork, uniting diverse teams 
+              to create cohesive and impactful product experiences.
+            </p>
+            <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
               As a designer I believe in making intuitive and accessible designs. 
               I'm a storyteller first weaving in the needs of the user and business.
             </p>
@@ -216,7 +221,7 @@ export default function About() {
             </p>
           </div>
           <div className="mt-8 flex justify-start space-x-4">
-            <SocialLink href="https://www.linkedin.com/in/annanguyen42/" icon="linkedin" />
+            <SocialLink href="https://www.linkedin.com/in/nguyendesign/" icon="linkedin" />
             <SocialLink href="https://github.com/wailingwombat" icon="github" />
             <SocialLink href="https://dribbble.com/anna_nguyen" icon="dribbble" />
             <SocialLink href="https://www.are.na/anna-nguyen-0rkqu6uzk-q/channels" icon="arena" />

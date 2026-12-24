@@ -118,7 +118,7 @@ export default function Resume() {
   return (
     <div className="max-w-4xl mx-auto p-4">
       <div className="flex justify-end mt-4 mb-4">
-        <a href="/hanh_nguyen_resume_2025.pdf" download>
+        <a href="/anna_nguyen_resume_2026.pdf" download>
           <Button
             text="Download PDF"
             icon={<i className="fas fa-download"></i>}

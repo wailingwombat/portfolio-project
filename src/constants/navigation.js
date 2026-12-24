@@ -26,7 +26,7 @@ export const socialLinks = [
     id: 'linkedin',
     label: 'LinkedIn',
     icon: 'fab fa-linkedin',
-    username: 'annanguyen42',
+    username: 'nguyendesign',
     url: '#', // Replace with actual URL
   },
   {
