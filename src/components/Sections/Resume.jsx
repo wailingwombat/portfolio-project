@@ -11,7 +11,11 @@ import Button from '../ui/Button';
 const HighlightedText = ({ text, highlights }) => {
   const { darkMode } = useTheme();
   
-  const segments = text.split(new RegExp(`(${highlights.join('|')})`, 'g'));
+  // Escape special characters so phrases like "150+ products" match literally
+  const escaped = highlights.map((h) => h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const segments = escaped.length
+    ? text.split(new RegExp(`(${escaped.join('|')})`, 'g'))
+    : [text];
   
   return segments.map((segment, index) => (
     highlights.includes(segment) ? (
@@ -118,7 +122,7 @@ export default function Resume() {
   return (
     <div className="max-w-4xl mx-auto p-4">
       <div className="flex justify-end mt-4 mb-4">
-        <a href="/hanh_nguyen_resume_2025.pdf" download>
+        <a href="/anna_nguyen_resume_2026.pdf" download>
           <Button
             text="Download PDF"
             icon={<i className="fas fa-download"></i>}

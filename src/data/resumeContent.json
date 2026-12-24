@@ -1,6 +1,6 @@
 {
   "careerSummary": {
-    "content": "Over 9+ years of experience at IBM shipping enterprise software solutions. Specializing in fostering cross-functional teamwork, uniting diverse teams to achieve cohesive and impactful product experiences. Strong technical background, allowing for effective collaboration with developers.",
+    "content": "Currently designing for developers with plural.sh. Over 10 years of experience, including 9 at IBM, shipping enterprise software solutions. Specializing in fostering cross-functional teamwork, uniting diverse teams to achieve cohesive and impactful product experiences. Strong technical background, allowing for effective collaboration with developers.",
     "highlights": [
       "enterprise software",
       "Strong technical background"
@@ -8,20 +8,38 @@
   },
   "experience": [
     {
+      "title": "Senior Product Designer",
+      "company": "plural.sh",
+      "period": "Nov 2025 - Present",
+      "location": "New York",
+      "achievements": [
+        {
+          "title": "0 to 1 Agentic Tooling",
+          "content": "Designed a new agent feature from scratch that won new customers - sole designer working on Workbenches, a tool that lets DevOps teams automate alert responses, infrastructure fixes, and eng tickets end-to-end.",
+          "highlights": []
+        },
+        {
+          "title": "Go-to-Market Design",
+          "content": "Owned design across every stage of the customer journey. Independently redesigned the marketing site using AI coding tools with developer review only, shipped an interactive product demo to replace static imagery and increase engagement, built AI-generated sales decks to accelerate deal cycles, and led conference creative and swag strategy that generated leads across major conferences.",
+          "highlights": ["redesigned the marketing site", "generated leads"]
+        }
+      ]
+    },
+    {
       "title": "Lead User Experience Designer",
       "company": "IBM CIO Design",
-      "period": "Mar 2023 - Present",
+      "period": "Mar 2023 - Nov 2025",
       "location": "New York",
       "achievements": [
         {
           "title": "Gen AI Experience",
-          "content": "Integrated AI tools into IBM's work processes. Automating day-to-day manual tasks for developers, consultants, and sales teams, reducing time spent on routine activities.",
-          "highlights": ["reducing time"]
+          "content": "Led UX research with IBM's legal team to scope their unique needs and design an MVP contract review tool for due diligence.",
+          "highlights": ["contract review tool"]
         },
         {
           "title": "Designing at Scale",
-          "content": "Overhauled internal metrics dashboard, enhancing accessibility of key metrics, allowing the team to identify UX improvements and decreasing in response time to user complaints about their tool.",
-          "highlights": ["decreasing in response time"]
+          "content": "Overhauled internal metrics dashboard, enhancing accessibility of key metrics, allowing the team to identify UX improvements and decreasing response time to user complaints about their tool.",
+          "highlights": ["decreasing response time"]
         },
         {
           "title": "Research Advocacy",
@@ -33,7 +51,7 @@
     {
       "title": "User Experience Designer",
       "company": "IBM CIO Design",
-      "period": "Jun 2018 - Mar 2023",
+      "period": "Aug 2016 - Mar 2023",
       "location": "New York",
       "achievements": [
         {
@@ -42,27 +60,9 @@
           "highlights": ["reduced productivity downtime"]
         },
         {
-          "title": "Data Visualization Design",
-          "content": "Redesigned the sales plan tool to enhance clarity around compensation structures, increasing comprehension of sales quotas and incentives, improving the sales team's performance and motivation.",
-          "highlights": ["increasing comprehension"]
-        },
-        {
           "title": "0 to 1 Product Design",
           "content": "Designed and launched an internal Slack tool to resolve common IT queries, increasing the containment rate and freeing support agents to tackle more complex issues.",
           "highlights": ["increasing the containment rate"]
-        }
-      ]
-    },
-    {
-      "title": "User Experience Designer",
-      "company": "IBM Watson & Cloud Platform",
-      "period": "Aug 2016 - Jun 2018",
-      "location": "New York",
-      "achievements": [
-        {
-          "title": "Service Design",
-          "content": "Mapped the Bluemix (Cloud platform) developer experience and created a service blueprint, building consensus across product teams. Improved the click-through rate on IBM Cloud marketing pages through heat map analysis. Enhanced documentation and introduced a trial option based on competitive analysis, reducing the time and barriers to entry for setting up a blockchain application",
-          "highlights": ["reducing the time and barriers"]
         }
       ]
     }

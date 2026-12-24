@@ -15,12 +15,12 @@ export default function Footer() {
           </p>
           
           <div className="flex flex-col space-y-2">
-            <a href="https://www.linkedin.com/in/annanguyen42/" 
+            <a href="https://www.linkedin.com/in/nguyendesign/" 
                target="_blank" 
                rel="noopener noreferrer" 
                className="hover:text-gray-300 flex items-center gap-3 text-base">
               <i className="fab fa-linkedin text-xl w-6"></i>
-              <span>annanguyen42</span>
+              <span>nguyendesign</span>
             </a>
             <a href="https://github.com/wailingwombat" 
                target="_blank" 

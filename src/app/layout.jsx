@@ -4,19 +4,19 @@ import '@/styles/globals.css';
 
 export const metadata = {
   title: 'Hanh Nguyen Portfolio',
-  description: 'UX Designer at IBM based in NYC',
-  metadataBase: new URL('https://hanhnguyen.design'),
+  description: 'Senior Product Designer at Plural based in NYC',
+  metadataBase: new URL('https://www.annanguyen.design'),
   openGraph: {
     title: 'Hanh Nguyen Portfolio',
-    description: 'UX Designer at IBM based in NYC',
-    url: 'https://hanhnguyen.design',
+    description: 'Senior Product Designer at Plural based in NYC',
+    url: 'https://www.annanguyen.design',
     siteName: 'Hanh Nguyen Portfolio',
     images: [
       {
         url: 'https://www.annanguyen.design/images/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Hanh Nguyen - UX Designer Portfolio',
+        alt: 'Hanh Nguyen - Product Designer Portfolio',
       },
     ],
     locale: 'en_US',
@@ -25,7 +25,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Hanh Nguyen Portfolio',
-    description: 'UX Designer at IBM based in NYC',
+    description: 'Senior Product Designer at Plural based in NYC',
     images: ['https://www.annanguyen.design/images/og-image.jpg'],
   },
   robots: {
