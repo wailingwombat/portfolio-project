@@ -28,6 +28,17 @@ body {
   background-color: #282C10;
 }
 
+/* Set by the script in layout.jsx while dark mode is being applied */
+.theme-pending body {
+  visibility: hidden;
+}
+
+.theme-pending *,
+.theme-pending *::before,
+.theme-pending *::after {
+  transition: none !important;
+}
+
 /* Add any custom styles here */
 .speech-bubble {
   max-width: 200px;

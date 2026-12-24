@@ -36,7 +36,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="icon" href="/favicon.ico" sizes="any" />
         <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
@@ -56,9 +56,12 @@ export default function RootLayout({ children }) {
       theme === 'dark' ||
       (!theme && window.matchMedia('(prefers-color-scheme: dark)').matches)
     ) {
-      document.documentElement.classList.add('dark');
+      // Keep the page hidden until dark mode is applied, so it never flashes light
+      document.documentElement.classList.add('dark', 'theme-pending');
+      setTimeout(function() {
+        document.documentElement.classList.remove('theme-pending');
+      }, 10000);
       document.documentElement.style.backgroundColor = '#202124';
-      document.body.style.backgroundColor = '#202124';
     }
   } catch (e) {}
 })();
