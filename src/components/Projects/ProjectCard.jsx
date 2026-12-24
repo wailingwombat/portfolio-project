@@ -7,7 +7,11 @@ export default function ProjectCard({ project, onClick }) {
   const { darkMode } = useTheme();
   const router = useRouter();
 
+  // Projects with an externalUrl open that site instead of a case study
+  const isExternal = Boolean(project.externalUrl);
+
   const handleClick = (e) => {
+    if (isExternal) return;
     e.preventDefault();
     const route = projectRoutes[project.id];
     if (route) {
@@ -18,8 +22,9 @@ export default function ProjectCard({ project, onClick }) {
 
   return (
     <Link
-      href={projectRoutes[project.id]}
+      href={isExternal ? project.externalUrl : projectRoutes[project.id]}
       onClick={handleClick}
+      {...(isExternal && { target: '_blank', rel: 'noopener noreferrer' })}
       className={`block rounded-lg overflow-hidden shadow-lg transition-transform hover:scale-[1.02] ${
         darkMode ? "bg-[#3A3F42]" : "bg-white"
       }`}
@@ -42,6 +47,12 @@ export default function ProjectCard({ project, onClick }) {
               darkMode ? "text-white" : "text-[#333]"
             }`}>
               {project.title}
+              {isExternal && (
+                <>
+                  <i className="fas fa-arrow-up-right-from-square ml-2 text-xs" aria-hidden="true"></i>
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </>
+              )}
             </span>
           </div>
           <p className={`text-lg md:text-xl font-semibold ${
@@ -53,17 +64,7 @@ export default function ProjectCard({ project, onClick }) {
             <span className={`text-sm ${
               darkMode ? "text-gray-400" : "text-gray-600"
             }`}>
-              {project.timeline}
-            </span>
-            <span className={`text-sm ${
-              darkMode ? "text-gray-400" : "text-gray-600"
-            }`}>
-              •
-            </span>
-            <span className={`text-sm ${
-              darkMode ? "text-gray-400" : "text-gray-600"
-            }`}>
-              {project.role}
+              {project.timeline}, {project.role}
             </span>
           </div>
         </div>

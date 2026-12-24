@@ -37,7 +37,7 @@ function ExperienceItem({ title, company, location, period, achievements }) {
     <div className={`${darkMode ? "bg-[#3A3F42]" : "bg-white"} p-6 rounded-lg shadow-sm mb-6`}>
       <h3 className="text-base md:text-lg text-[#279A7D] font-bold mb-1">{title}</h3>
       <div className={`${darkMode ? "text-gray-300" : "text-gray-600"} mb-4`}>
-        {company} • {period} {location && `| ${location}`}
+        {company}, {period} {location && `| ${location}`}
       </div>
       <ul className="space-y-4">
         {achievements.map((achievement, index) => (
@@ -105,7 +105,7 @@ function Education({ education }) {
         <div key={index} className="mb-4">
           <h3 className="text-xl text-[#279A7D] font-bold mb-1">{item.degree}</h3>
           <div className={`${darkMode ? "text-gray-300" : "text-gray-600"}`}>
-            {item.school} • {item.period}
+            {item.school}, {item.period}
           </div>
           <div className={`${darkMode ? "text-gray-300" : "text-gray-600"}`}>{item.major}</div>
           {item.minor && <div className={`${darkMode ? "text-gray-300" : "text-gray-600"}`}>{item.minor}</div>}

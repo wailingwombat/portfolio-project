@@ -46,7 +46,7 @@ export default function Work({ setActiveTab }) {
           <h1 className={`text-2xl md:text-2xl mb-4 ${
             darkMode ? "text-white" : "text-black"
           }`}>
-            I'm Hanh (Anna) product designer based in NYC.
+            I'm Hanh (Anna), a senior product designer based in NYC.
           </h1>
           <p className={`text-xl md:text-2xl max-w-2xl ${
             darkMode ? "text-gray-300" : "text-gray-700"

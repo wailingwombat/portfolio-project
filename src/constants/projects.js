@@ -6,8 +6,21 @@ import thumbnailPhoto3 from '../assets/images/thumbnails/thumbnail3_mail.webp';
 import thumbnailPhoto3Fallback from '../assets/images/thumbnails/thumbnail3_mail.png';
 import thumbnailPhoto4 from '../assets/images/thumbnails/thumbnail4_journey.webp';
 import thumbnailPhoto4Fallback from '../assets/images/thumbnails/thumbnail4_journey.jpg';
+import thumbnailPhoto5 from '../assets/images/thumbnails/thumbnail5_workbenches.webp';
 
 export const projects = [
+  {
+    // Links out to the live product page, so there is no case study
+    id: 'workbenches',
+    title: 'Workbenches',
+    description: 'Designed a 0 to 1 agent tool that lets DevOps teams automate alert responses, infrastructure fixes, and tickets',
+    company: 'Plural',
+    companyColor: '#4A51F2',
+    image: thumbnailPhoto5.src,
+    externalUrl: 'https://www.plural.sh/workbenches',
+    timeline: '2025 - Present',
+    role: 'Senior Product Designer'
+  },
   {
     id: 'dashboard-survey',
     title: 'Internal Metrics Dashboard',
