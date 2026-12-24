@@ -110,7 +110,7 @@ export default function About() {
       platform: "linkedin"
     },
     {
-      name: "Maddy Barr",
+      name: "Madison Barr",
       role: "Designer",
       company: "IBM",
       url: "https://www.linkedin.com/in/maddybarr/",
