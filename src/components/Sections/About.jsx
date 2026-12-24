@@ -190,42 +190,41 @@ export default function About() {
 
   return (
     <div className="max-w-6xl mx-auto py-24 px-4">
-      <div className="flex flex-col md:flex-row items-center gap-12 mb-24">
-        <div className="w-full md:w-1/2">
+      {/* The text card sets the row height; the photo fills it so both edges line up */}
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-8 mb-24">
+        <div className="relative mb-4 md:mb-0">
           <img
             src={profilePhoto.src || profilePhoto}
             alt="Professional headshot in outdoor setting"
-            className="w-full h-[500px] object-cover rounded-lg"
+            className="w-full h-[500px] md:absolute md:inset-0 md:h-full object-cover rounded-lg"
           />
         </div>
-        <div className="w-full md:w-1/2">
-          <div className={`${darkMode ? "bg-[#3A3F42]" : "bg-white"} rounded-lg p-8 shadow-sm`}>
-            <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
-              I'm a Senior Product Designer at Plural, where I design for developers. 
-              I specialize in fostering cross-functional teamwork, uniting diverse teams 
-              to create cohesive and impactful product experiences.
-            </p>
-            <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
-              As a designer I believe in making intuitive and accessible designs. 
-              I'm a storyteller first weaving in the needs of the user and business.
-            </p>
-            <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
-              I bring a research-driven perspective into my projects and can easily 
-              communicate and collaborate with developers and stakeholders across teams. 
-              I find it exciting to design functional, accessible solutions that are 
-              scaled for a large number of people.
-            </p>
-            <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed`}>
-              When I am not designing you may find me taking street photos, making 
-              crooked pots, or finding the next plant to add to my home
-            </p>
-          </div>
-          <div className="mt-8 flex justify-start space-x-4">
-            <SocialLink href="https://www.linkedin.com/in/nguyendesign/" icon="linkedin" />
-            <SocialLink href="https://github.com/wailingwombat" icon="github" />
-            <SocialLink href="https://dribbble.com/anna_nguyen" icon="dribbble" />
-            <SocialLink href="https://www.are.na/anna-nguyen-0rkqu6uzk-q/channels" icon="arena" />
-          </div>
+        <div className={`${darkMode ? "bg-[#3A3F42]" : "bg-white"} rounded-lg p-8 shadow-sm`}>
+          <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
+            I'm a Senior Product Designer at Plural, where I design for developers. 
+            I specialize in fostering cross-functional teamwork, uniting diverse teams 
+            to create cohesive and impactful product experiences.
+          </p>
+          <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
+            As a designer I believe in making intuitive and accessible designs. 
+            I'm a storyteller first weaving in the needs of the user and business.
+          </p>
+          <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed mb-6`}>
+            I bring a research-driven perspective into my projects and can easily 
+            communicate and collaborate with developers and stakeholders across teams. 
+            I find it exciting to design functional, accessible solutions that are 
+            scaled for a large number of people.
+          </p>
+          <p className={`text-base md:text-lg ${darkMode ? "text-white" : "text-[#333]"} leading-relaxed`}>
+            When I am not designing you may find me taking street photos, making 
+            crooked pots, or finding the next plant to add to my home
+          </p>
+        </div>
+        <div className="md:col-start-2 flex items-center justify-start space-x-4">
+          <SocialLink href="https://www.linkedin.com/in/nguyendesign/" icon="linkedin" />
+          <SocialLink href="https://github.com/wailingwombat" icon="github" />
+          <SocialLink href="https://dribbble.com/anna_nguyen" icon="dribbble" />
+          <SocialLink href="https://www.are.na/anna-nguyen-0rkqu6uzk-q/channels" icon="arena" />
         </div>
       </div>
 
