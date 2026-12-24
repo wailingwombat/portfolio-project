@@ -2,7 +2,6 @@
   "careerSummary": {
     "content": "Currently designing for developers with plural.sh. Over 10 years of experience, including 9 at IBM, shipping enterprise software solutions. Specializing in fostering cross-functional teamwork, uniting diverse teams to achieve cohesive and impactful product experiences. Strong technical background, allowing for effective collaboration with developers.",
     "highlights": [
-      "designing for developers",
       "enterprise software",
       "Strong technical background"
     ]
@@ -17,12 +16,12 @@
         {
           "title": "0 to 1 Agentic Tooling",
           "content": "Designed a new agent feature from scratch that won new customers - sole designer working on Workbenches, a tool that lets DevOps teams automate alert responses, infrastructure fixes, and eng tickets end-to-end.",
-          "highlights": ["won new customers"]
+          "highlights": []
         },
         {
           "title": "Go-to-Market Design",
           "content": "Owned design across every stage of the customer journey. Independently redesigned the marketing site using AI coding tools with developer review only, shipped an interactive product demo to replace static imagery and increase engagement, built AI-generated sales decks to accelerate deal cycles, and led conference creative and swag strategy that generated leads across major conferences.",
-          "highlights": ["every stage of the customer journey"]
+          "highlights": ["redesigned the marketing site", "generated leads"]
         }
       ]
     },

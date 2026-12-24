@@ -11,7 +11,11 @@ import Button from '../ui/Button';
 const HighlightedText = ({ text, highlights }) => {
   const { darkMode } = useTheme();
   
-  const segments = text.split(new RegExp(`(${highlights.join('|')})`, 'g'));
+  // Escape special characters so phrases like "150+ products" match literally
+  const escaped = highlights.map((h) => h.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+  const segments = escaped.length
+    ? text.split(new RegExp(`(${escaped.join('|')})`, 'g'))
+    : [text];
   
   return segments.map((segment, index) => (
     highlights.includes(segment) ? (
