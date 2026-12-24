@@ -33,13 +33,13 @@ export default function ProjectCard({ project, onClick }) {
         <img
           src={project.image}
           alt={`${project.title} preview`}
-          className="w-full h-[300px] object-cover"
+          className="w-full aspect-[7/4] object-cover"
         />
         <div className="p-6 flex flex-col h-full justify-between">
           <div className="flex items-baseline gap-2 mb-2">
             <span 
               className="text-sm font-semibold"
-              style={{ color: project.companyColor }}
+              style={{ color: darkMode ? project.companyColorDark : project.companyColor }}
             >
               {project.company}
             </span>
@@ -55,6 +55,11 @@ export default function ProjectCard({ project, onClick }) {
               )}
             </span>
           </div>
+          {project.companyNote && (
+            <p className={`text-sm -mt-1 mb-2 ${darkMode ? "text-gray-400" : "text-gray-600"}`}>
+              {project.companyNote}
+            </p>
+          )}
           <p className={`text-lg md:text-xl font-semibold ${
             darkMode ? "text-gray-300" : "text-[#666]"
           } mt-2`}>
