@@ -166,7 +166,7 @@ export default function ProjectLayout({ project, setActiveTab }) {
                 >
                   <div 
                     className="text-4xl font-bold mb-2"
-                    style={{ color: project.companyColor }}
+                    style={{ color: darkMode ? project.companyColorDark : project.companyColor }}
                   >
                     {stat.value}
                   </div>
@@ -472,7 +472,7 @@ export default function ProjectLayout({ project, setActiveTab }) {
         <div className="mb-12">
           <div className="max-w-6xl mx-auto px-4">
             <div className="mb-2 flex items-baseline gap-2">
-              <span className="font-bold text-lg md:text-xl" style={{ color: project.companyColor }}>
+              <span className="font-bold text-lg md:text-xl" style={{ color: darkMode ? project.companyColorDark : project.companyColor }}>
                 {project.company}
               </span>
               <span className={`font-bold text-lg md:text-xl ${darkMode ? "text-white" : "text-black"}`}>
