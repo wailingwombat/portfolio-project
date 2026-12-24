@@ -19,7 +19,7 @@ export const projects = [
     image: thumbnailPhoto5.src,
     externalUrl: 'https://www.plural.sh/workbenches',
     timeline: '2025 - Present',
-    role: 'Sole Product Designer'
+    role: 'Senior Product Designer'
   },
   {
     id: 'dashboard-survey',
