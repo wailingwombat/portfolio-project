@@ -6,7 +6,8 @@ import React from 'react';
 import Image from 'next/image';
 import CompareSlider from '@/components/Blog/CompareSlider';
 
-export function MarkdownContent({ children }) {
+// Memoized, or changing the text size or theme would rebuild the post and restart its videos
+export const MarkdownContent = React.memo(function MarkdownContent({ children }) {
   // Load the first 3 images early. Reading them from the text, rather than
   // counting during render, gives the same answer on the server and in the browser.
   const priorityImages = [...String(children).matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)]
@@ -165,4 +166,4 @@ export function MarkdownContent({ children }) {
       {children}
     </ReactMarkdown>
   );
-} 
+});
