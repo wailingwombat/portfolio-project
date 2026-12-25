@@ -7,11 +7,15 @@ export default function ProjectCard({ project, onClick }) {
   const { darkMode } = useTheme();
   const router = useRouter();
 
-  // Projects with an externalUrl open that site instead of a case study
-  const isExternal = Boolean(project.externalUrl);
+  // Projects with an externalUrl open that site instead of a case study, and
+  // those with a playUrl open an app on this site. Both get their own tab.
+  const opensNewTab = Boolean(project.externalUrl || project.playUrl);
+
+  // Apps on this site are separate from it, so they need a full page load
+  const Card = project.playUrl ? 'a' : Link;
 
   const handleClick = (e) => {
-    if (isExternal) return;
+    if (opensNewTab) return;
     e.preventDefault();
     const route = projectRoutes[project.id];
     if (route) {
@@ -21,10 +25,10 @@ export default function ProjectCard({ project, onClick }) {
   };
 
   return (
-    <Link
-      href={isExternal ? project.externalUrl : projectRoutes[project.id]}
+    <Card
+      href={project.playUrl || project.externalUrl || projectRoutes[project.id]}
       onClick={handleClick}
-      {...(isExternal && { target: '_blank', rel: 'noopener noreferrer' })}
+      {...(opensNewTab && { target: '_blank', rel: 'noopener noreferrer' })}
       className={`block rounded-lg overflow-hidden shadow-lg transition-transform hover:scale-[1.02] ${
         darkMode ? "bg-[#3A3F42]" : "bg-white"
       }`}
@@ -47,7 +51,7 @@ export default function ProjectCard({ project, onClick }) {
               darkMode ? "text-white" : "text-[#333]"
             }`}>
               {project.title}
-              {isExternal && (
+              {opensNewTab && (
                 <>
                   <i className="fas fa-arrow-up-right-from-square ml-2 text-xs" aria-hidden="true"></i>
                   <span className="sr-only"> (opens in a new tab)</span>
@@ -74,6 +78,6 @@ export default function ProjectCard({ project, onClick }) {
           </div>
         </div>
       </div>
-    </Link>
+    </Card>
   );
 }

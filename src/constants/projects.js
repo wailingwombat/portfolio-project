@@ -7,6 +7,7 @@ import thumbnailPhoto3Fallback from '../assets/images/thumbnails/thumbnail3_mail
 import thumbnailPhoto4 from '../assets/images/thumbnails/thumbnail4_journey.webp';
 import thumbnailPhoto4Fallback from '../assets/images/thumbnails/thumbnail4_journey.jpg';
 import thumbnailPhoto5 from '../assets/images/thumbnails/thumbnail5_workbenches.webp';
+import thumbnailPhoto6 from '../assets/images/thumbnails/thumbnail6_escape-room.webp';
 
 export const projects = [
   {
@@ -720,6 +721,20 @@ export const projects = [
         alt: 'Improved homepage and trial clickthrough for IBM Blockchain.'
       },
     ]
+  },
+  {
+    // A game, so the card opens it instead of a case study
+    id: 'escape-room',
+    title: 'Escape Room',
+    description: 'My first portfolio helps recruiters. This one traps them.',
+    company: 'Personal',
+    companyNote: 'Playable haunted portfolio',
+    companyColor: '#B0304A',
+    companyColorDark: '#F2A0B0',
+    image: thumbnailPhoto6.src,
+    playUrl: '/escape-room',
+    timeline: '2025 - 2026',
+    role: 'Designer and Jailer'
   }
 ];
 

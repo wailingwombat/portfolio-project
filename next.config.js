@@ -1,3 +1,6 @@
+// To use a copy of the game running on this Mac: ESCAPE_ROOM_URL=http://localhost:3200
+const ESCAPE_ROOM = process.env.ESCAPE_ROOM_URL || 'https://escape-room-eight-umber.vercel.app';
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   images: {
@@ -6,6 +9,10 @@ const nextConfig = {
     imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
     minimumCacheTTL: 60,
     unoptimized: true,
+  },
+  // The escape room is its own project. It's shown here, under this site's address.
+  async rewrites() {
+    return ['/escape-room', '/escape-room/:path*'].map((source) => ({ source, destination: ESCAPE_ROOM + source }));
   },
   // Ensure all assets are served over HTTPS
   async headers() {

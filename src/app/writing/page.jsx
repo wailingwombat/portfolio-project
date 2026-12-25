@@ -20,6 +20,23 @@ export default function WritingIndex() {
           
           <div className="space-y-6">
             <Link 
+              href="/writing/same-room-17-months-apart"
+              className={`block p-6 rounded-lg transition-all hover:scale-[1.02] ${
+                darkMode 
+                  ? 'bg-[#2A2A2A] hover:bg-[#3A3A3A]' 
+                  : 'bg-gray-50 hover:bg-gray-100'
+              }`}
+            >
+              <h2 className={`text-2xl font-semibold mb-2 ${
+                darkMode ? 'text-white' : 'text-black'
+              }`}>
+                It’s Fun to Build Again
+              </h2>
+              <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
+                My first portfolio helps recruiters. This one traps them.
+              </p>
+            </Link>
+            <Link 
               href="/writing/vibe-coding-my-portfolio"
               className={`block p-6 rounded-lg transition-all hover:scale-[1.02] ${
                 darkMode 

@@ -4,8 +4,10 @@ import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
 import { vscDarkPlus } from 'react-syntax-highlighter/dist/esm/styles/prism';
 import React from 'react';
 import Image from 'next/image';
+import CompareSlider from '@/components/Blog/CompareSlider';
 
-export function MarkdownContent({ children }) {
+// Memoized, or changing the text size or theme would rebuild the post and restart its videos
+export const MarkdownContent = React.memo(function MarkdownContent({ children }) {
   // Load the first 3 images early. Reading them from the text, rather than
   // counting during render, gives the same answer on the server and in the browser.
   const priorityImages = [...String(children).matchAll(/!\[[^\]]*\]\(([^)\s]+)/g)]
@@ -33,6 +35,26 @@ export function MarkdownContent({ children }) {
           if (hasOnlyImage) {
             // Create a figure element for the image
             const imgNode = node.children[0];
+            const { src, alt, title } = imgNode.properties;
+
+            // Two special kinds of picture:
+            //   ![Caption](clip.mp4)
+            //   ![Caption](after.webp "before.webp | Before label | After label")
+            const [before, beforeLabel, afterLabel] = (title || '').split('|').map((part) => part.trim());
+            const isVideo = src.endsWith('.mp4');
+            if (isVideo || afterLabel) {
+              return (
+                <figure className="my-8">
+                  {isVideo ? (
+                    <video src={src} controls muted loop playsInline preload="metadata" className="w-full rounded-lg bg-black" aria-label={alt} />
+                  ) : (
+                    <CompareSlider before={before} after={src} beforeLabel={beforeLabel} afterLabel={afterLabel} alt={alt} />
+                  )}
+                  <figcaption className="text-center text-sm text-gray-500 mt-2">{alt}</figcaption>
+                </figure>
+              );
+            }
+
             const isFirstImage = priorityImages.includes(imgNode.properties.src);
             
             return (
@@ -81,6 +103,23 @@ export function MarkdownContent({ children }) {
             </li>
           );
         },
+        // Customize tables
+        table: ({ node, ...props }) => (
+          <div className="my-8 overflow-x-auto">
+            <table className="w-full text-left text-base" {...props} />
+          </div>
+        ),
+        th: ({ node, ...props }) => (
+          <th className="py-2 pr-4 font-semibold border-b border-gray-400" {...props} />
+        ),
+        td: ({ node, ...props }) => (
+          <td className="py-2 pr-4 border-b border-gray-400/30" {...props} />
+        ),
+        // Customize links
+        a: ({ node, ...props }) => (
+          // The escape room gets its own tab, so the post is still there afterwards
+          <a className="underline" {...(props.href === '/escape-room' && { target: '_blank', rel: 'noopener noreferrer' })} {...props} />
+        ),
         // Customize code blocks
         code: ({ node, inline, className, children, ...props }) => {
           const match = /language-(\w+)/.exec(className || '');
@@ -130,4 +169,4 @@ export function MarkdownContent({ children }) {
       {children}
     </ReactMarkdown>
   );
-} 
+});
