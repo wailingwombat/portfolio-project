@@ -10,8 +10,11 @@ export default function ProjectCard({ project, onClick }) {
   // Projects with an externalUrl open that site instead of a case study
   const isExternal = Boolean(project.externalUrl);
 
+  // Projects with a playUrl are separate apps on this site, so they need a full page load
+  const Card = project.playUrl ? 'a' : Link;
+
   const handleClick = (e) => {
-    if (isExternal) return;
+    if (isExternal || project.playUrl) return;
     e.preventDefault();
     const route = projectRoutes[project.id];
     if (route) {
@@ -21,8 +24,8 @@ export default function ProjectCard({ project, onClick }) {
   };
 
   return (
-    <Link
-      href={isExternal ? project.externalUrl : projectRoutes[project.id]}
+    <Card
+      href={project.playUrl || project.externalUrl || projectRoutes[project.id]}
       onClick={handleClick}
       {...(isExternal && { target: '_blank', rel: 'noopener noreferrer' })}
       className={`block rounded-lg overflow-hidden shadow-lg transition-transform hover:scale-[1.02] ${
@@ -74,6 +77,6 @@ export default function ProjectCard({ project, onClick }) {
           </div>
         </div>
       </div>
-    </Link>
+    </Card>
   );
 }
