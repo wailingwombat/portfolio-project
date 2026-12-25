@@ -1,5 +1,31 @@
 'use client'
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
+
+const RETRIES = 6;
+
+// Browsers don't ask again for a picture that failed, so one dropped connection would leave a hole in the page
+function Picture(props) {
+  const [attempt, setAttempt] = useState(0);
+  const [failed, setFailed] = useState(false);
+  const picture = useRef(null);
+
+  // It may have failed before this code was running
+  useEffect(() => {
+    const { complete, naturalWidth, currentSrc } = picture.current;
+    if (complete && currentSrc && !naturalWidth) setFailed(true);
+  }, []);
+
+  useEffect(() => {
+    if (!failed || attempt >= RETRIES) return;
+    const timer = setTimeout(() => {
+      setFailed(false);
+      setAttempt(attempt + 1);
+    }, 1000 * 2 ** attempt);
+    return () => clearTimeout(timer);
+  }, [failed, attempt]);
+
+  return <img key={attempt} ref={picture} loading="lazy" onError={() => setFailed(true)} {...props} />;
+}
 
 // Two pictures of the same view, with a divider to drag between them
 export default function CompareSlider({ before, after, beforeLabel, afterLabel, alt }) {
@@ -8,11 +34,10 @@ export default function CompareSlider({ before, after, beforeLabel, afterLabel, 
 
   return (
     <div className="not-prose relative w-full aspect-[8/5] overflow-hidden rounded-lg focus-within:ring-2 focus-within:ring-offset-2 focus-within:ring-[#C2415B]">
-      <img src={after} alt={`${alt} ${afterLabel}`} loading="lazy" className="absolute inset-0 !m-0 w-full h-full object-cover" />
-      <img
+      <Picture src={after} alt={`${alt} ${afterLabel}`} className="absolute inset-0 !m-0 w-full h-full object-cover" />
+      <Picture
         src={before}
         alt={`${alt} ${beforeLabel}`}
-        loading="lazy"
         className="absolute inset-0 !m-0 w-full h-full object-cover"
         style={{ clipPath: `inset(0 ${100 - position}% 0 0)` }}
       />
