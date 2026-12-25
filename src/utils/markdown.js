@@ -116,7 +116,10 @@ export const MarkdownContent = React.memo(function MarkdownContent({ children })
           <td className="py-2 pr-4 border-b border-gray-400/30" {...props} />
         ),
         // Customize links
-        a: ({ node, ...props }) => <a className="underline" {...props} />,
+        a: ({ node, ...props }) => (
+          // The escape room gets its own tab, so the post is still there afterwards
+          <a className="underline" {...(props.href === '/escape-room' && { target: '_blank', rel: 'noopener noreferrer' })} {...props} />
+        ),
         // Customize code blocks
         code: ({ node, inline, className, children, ...props }) => {
           const match = /language-(\w+)/.exec(className || '');
