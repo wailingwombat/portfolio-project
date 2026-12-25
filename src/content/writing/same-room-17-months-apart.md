@@ -4,11 +4,11 @@ date: "2026-12-24"
 readingTime: "4 min read"
 ---
 
-My favourite games growing up were escape rooms. Back then, everyone was building their own site and designing their Neopets front page, just because it was fun.
+I love two things: Flash escape room games and horror. I grew up on those games, back when everyone was building their own site and designing their Neopets front page, just because it was fun.
 
-It’s now fun again to build. So I made an escape room for my portfolio. If my main portfolio was to make it easy for recruiters, [this one](/escape-room) is to trap and scare. Boo!
+It’s now fun again to build. So I put the two together and made a haunted escape room for my portfolio. If my main portfolio was to make it easy for recruiters, [this one](/escape-room) is to trap and scare. Boo!
 
-Halloween would be a more appropriate time, but it’s year-round for me :).
+Yes, I know it’s Christmas. Halloween would be a more appropriate time, but it’s year-round for me :).
 
 ![The room, from the door.](/images/blogs/same-room-17-months-apart/dooron-now.webp "/images/blogs/same-room-17-months-apart/dooron-july.webp | July 2025 | December 2026")
 
