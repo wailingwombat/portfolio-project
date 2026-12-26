@@ -50,7 +50,7 @@ export default function WritingIndex() {
                 Vibe coding my portfolio
               </h2>
               <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-              How I Built (and Broke) My Site So You Don't Have To
+              How I built (and broke) my site so you don't have to
               </p>
             </Link>
           </div>
