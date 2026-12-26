@@ -14,6 +14,10 @@ const nextConfig = {
   async rewrites() {
     return ['/escape-room', '/escape-room/:path*'].map((source) => ({ source, destination: ESCAPE_ROOM + source }));
   },
+  // The escape room post's first address
+  async redirects() {
+    return [{ source: '/writing/same-room-17-months-apart', destination: '/writing/its-fun-to-build-again', permanent: true }];
+  },
   // Ensure all assets are served over HTTPS
   async headers() {
     return [

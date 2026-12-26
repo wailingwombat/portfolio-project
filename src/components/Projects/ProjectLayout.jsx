@@ -35,7 +35,7 @@ export default function ProjectLayout({ project, setActiveTab }) {
   const metaData = [
     { label: 'Timeline', value: project.timeline },
     { label: 'Role', value: project.role },
-    { label: 'Team Size', value: project.team }
+    { label: 'Team size', value: project.team }
   ];
 
   useEffect(() => {
@@ -426,7 +426,7 @@ export default function ProjectLayout({ project, setActiveTab }) {
 
   return (
     <div className="max-w-6xl mx-auto py-24 px-4 relative">
-      {/* Table of Contents - Fixed on right */}
+      {/* Table of contents - Fixed on right */}
       <div className="hidden lg:block fixed right-8 top-25 w-48">
         <div className={`p-4 rounded-lg ${
           darkMode ? "bg-[#3A3F42]" : "bg-white"
@@ -434,7 +434,7 @@ export default function ProjectLayout({ project, setActiveTab }) {
           <h3 className={`text-sm font-medium mb-4 ${
             darkMode ? "text-white" : "text-[#333]"
           }`}>
-            Table of Contents
+            Table of contents
           </h3>
           <nav className="space-y-2">
             {sections.map((section) => (

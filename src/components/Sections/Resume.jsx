@@ -134,7 +134,7 @@ export default function Resume() {
         <h1 className={`text-xl md:text-2xl lg:text-3xl font-bold mb-4 ${
           darkMode ? "text-white" : "text-gray-900"
         }`}>
-          Career Summary
+          Career summary
         </h1>
         <div className={`${darkMode ? "bg-[#3A3F42]" : "bg-white"} p-6 rounded-lg shadow-sm`}>
           <div className={`${darkMode ? "text-gray-300" : "text-gray-600"}`}>
