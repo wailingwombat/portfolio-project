@@ -1,10 +1,10 @@
 ---
-title: "Vibe Coding My Portfolio"
+title: "Vibe coding my portfolio"
 date: "2025-05-08"
 readingTime: "10 min read"
 ---
 
-## How I Built (and Broke) My Site So You Don't Have To
+## How I built (and broke) my site so you don't have to
 
 After putting it off for way too long, I finally built a new portfolio from scratch—and I did it my way. No templates, no Squarespace, no Framer. Just me, some helpful AI tools, and a whole lot of spaghetti code. This post breaks down how I did it, what worked (and didn't), and how you can follow a similar process—especially if you're not a dev.
 
@@ -12,7 +12,7 @@ After putting it off for way too long, I finally built a new portfolio from scra
 
 I held off on rebuilding my site for a while—part stubbornness about my design philosophy (minimal, fast, non-intrusive) and part not wanting to give up control using a no-code builder. But I knew my old site wasn't working. It wasn't getting callbacks. It didn't feel like *me*—and it wasn't built for *hiring managers*.
 
-## Tools I Actually Used
+## Tools I actually used
 
 ![Testing tools](/images/blogs/vibe-coding-portfolio/create-vs-bolt.jpg)
 
@@ -26,7 +26,7 @@ Before landing on the stack I liked, I tried every trending tool. These are the 
 * **Kap** – for recording demos and micro-interactions
 * **FFmpeg** – to convert heavy GIFs into optimized WebP
 
-## Step-by-Step Process
+## Step-by-step process
 
 1. **Start with content, not code**  
    The hardest part wasn't technical—it was *gathering the story*. I pulled together research plans, decks, designs, and deliverables.
@@ -61,7 +61,7 @@ Before landing on the stack I liked, I tried every trending tool. These are the 
 
 ---
 
-## Developer Things That Tripped Me Up
+## Developer things that tripped me up
 These are the things an actual a developer would have told me "that's not the right solution, here's a better way to do it". But AI will just do as it's told.
 
 * I tried GitHub Pages first. Nope. Learned it only works for static Jekyll sites. If you ask the AI something, even if it's not best practice it will do it. **Remember to Google it too sometimes**. Switched to Vercel. 
@@ -75,7 +75,7 @@ These are the things an actual a developer would have told me "that's not the ri
 
 ---
 
-## Moments That Felt Like Magic ✨
+## Moments that felt like magic ✨
 
 * Adding a toggle button via prompt—worked first try
 * Never writing a single line of React code and getting a usuable site on  my local computer in a day
@@ -84,7 +84,7 @@ These are the things an actual a developer would have told me "that's not the ri
 * Debugging felt much easier, but I also started to learn how to read the errors
 ---
 
-## Constraints You Should Know
+## Constraints you should know
 
 * **Writing and organizing** all the content (you can't automate storytelling)
 * **Lots of manually importing text and photos**, I couldn't get it to just automatically add the text I want, but that's the nature of it being generative
@@ -92,7 +92,7 @@ These are the things an actual a developer would have told me "that's not the ri
 
 ---
 
-## Final Advice
+## Final advice
 ![Tips!](/images/blogs/vibe-coding-portfolio/tips.jpg)
 
 Start small. Break it down. Work like you would if you were building components for a design system in Figma. Use AI as a tool, you still need to guide it to tell the story you want, but the zeros and ones? That part's a little more human readable. Good luck on making your portfolio!

@@ -1,5 +1,5 @@
 ---
-title: "It’s Fun to Build Again"
+title: "It’s fun to build again"
 date: "2026-12-24"
 readingTime: "4 min read"
 ---

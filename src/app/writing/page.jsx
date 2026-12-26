@@ -11,7 +11,7 @@ export default function WritingIndex() {
         <h1 className={`text-4xl font-bold mb-8 ${
           darkMode ? 'text-white' : 'text-black'
         }`}>
-          Notes on Design
+          Notes on design
         </h1>
         <div className={`${darkMode ? 'text-gray-300' : 'text-gray-700'} space-y-8`}>
           <p className="text-lg">
@@ -20,7 +20,7 @@ export default function WritingIndex() {
           
           <div className="space-y-6">
             <Link 
-              href="/writing/same-room-17-months-apart"
+              href="/writing/its-fun-to-build-again"
               className={`block p-6 rounded-lg transition-all hover:scale-[1.02] ${
                 darkMode 
                   ? 'bg-[#2A2A2A] hover:bg-[#3A3A3A]' 
@@ -30,7 +30,7 @@ export default function WritingIndex() {
               <h2 className={`text-2xl font-semibold mb-2 ${
                 darkMode ? 'text-white' : 'text-black'
               }`}>
-                It’s Fun to Build Again
+                It’s fun to build again
               </h2>
               <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
                 My first portfolio helps recruiters. This one traps them.
@@ -47,10 +47,10 @@ export default function WritingIndex() {
               <h2 className={`text-2xl font-semibold mb-2 ${
                 darkMode ? 'text-white' : 'text-black'
               }`}>
-                Vibe Coding My Portfolio
+                Vibe coding my portfolio
               </h2>
               <p className={`${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
-              How I Built (and Broke) My Site So You Don't Have To
+              How I built (and broke) my site so you don't have to
               </p>
             </Link>
           </div>

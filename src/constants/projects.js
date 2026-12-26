@@ -26,7 +26,7 @@ export const projects = [
   },
   {
     id: 'dashboard-survey',
-    title: 'Internal Metrics Dashboard',
+    title: 'Internal metrics dashboard',
     description: 'From scattered feedback to actionable insight—centralized NPS and UX data shaped 83% of team roadmaps',
     company: 'IBM',
     companyNote: 'Enterprise technology',
@@ -45,7 +45,7 @@ export const projects = [
         title: 'Impact',
         content: 'There was a reduction in complaints of over surveying with new modal design changes.',
         stats: [
-          { value: '350+', label: 'Active Teams Supported' },
+          { value: '350+', label: 'Active teams supported' },
           { value: '83%', label: 'Users said it directly affected roadmap planning' },
           { value: '35%', label: 'Reduction in surveys shown to users' }
         ]
@@ -53,7 +53,7 @@ export const projects = [
       {
         id: 'challenge-internal-metrics',
         type: 'text-with-image',
-        title: 'The Challenge',
+        title: 'The challenge',
         content: 'Redesigning an internal survey tool and metrics dashboard that collect and support over 350 active teams and tools. The tool creates a centralized, consistent collection methodology for NPS and usability data, enabling teams to take action and improve their own tools user experience.',
         image: '/images/projects/dashboard-survey/survey_demo.webp',
         imageFallback: '/images/projects/dashboard-survey/survey_demo.gif',
@@ -67,7 +67,7 @@ export const projects = [
       {
         id: 'redesign',
         type: 'text-with-image',
-        title: 'The Redesign Approach',
+        title: 'The redesign approach',
         content: 'Unlike typical rebranding efforts, it needed to be subtle, seamlessly adapting to different site colors yet remaining noticeable for users to click on. Almost invisible when not in use. My task was to update the survey to comply to Carbon standards.',
         image: '/images/projects/dashboard-survey/survey_interation.png',
         alt: 'Screenshot of the new survey interface with updated Carbon-compliant design.'
@@ -93,7 +93,7 @@ export const projects = [
       {
         id: 'patterns',
         type: 'image-grid',
-        title: 'Branding & Consistency',
+        title: 'Branding & consistency',
         items: [
           {
             image: '/images/projects/dashboard-survey/vote_logo.png',
@@ -128,7 +128,7 @@ export const projects = [
       {
         id: 'user-experience',
         type: 'text-with-image',
-        title: 'Less Obstructive Surveys',
+        title: 'Less obstructive surveys',
         content: 'Surveys were designed to be less obstructive. The prior surveys had fixed modal backdrops. The new design increased flexibility, enabling users to move the survey. Special attention was given to ensuring compatibility with various website, app designs, and languages.',
         image: '/images/projects/dashboard-survey/language_iterations.png',
         alt: 'Survey modal with flexible design and language compatibility.'
@@ -137,7 +137,7 @@ export const projects = [
   },
   {
     id: 'it-support-chatbot',
-    title: 'IT Support Chatbot',
+    title: 'IT support chatbot',
     description: 'Designed an IT chatbot that reduced friction—and ticket volume',
     company: 'IBM',
     companyNote: 'Enterprise technology',
@@ -157,13 +157,13 @@ export const projects = [
         content: 'Significantly reduced tickets for basic IT issues and the project was a successful testing ground and was the launch point for a full chatbot on the support website.',
         stats: [
           { value: '18.7', label: 'Increase in NPS' },
-          { value: '38%', label: 'Reduction in simple Support Tickets' }
+          { value: '38%', label: 'Reduction in simple support tickets' }
         ]
       },
       {
         id: 'support-agent-overwhelmed',
         type: 'text-with-image',
-        title: 'The Challenge',
+        title: 'The challenge',
         content: 'Support agents were overwhelmed with answering common support problems rather than addressing complex IT issues. What if you could just ask those simple questions 24/7 on your phone? I was tasked to help the team complete discovery and launch the chatbot.',
         image: '/images/projects/it-support-chatbot/demo.webp',
         imageFallback: '/images/projects/it-support-chatbot/demo.gif',
@@ -177,7 +177,7 @@ export const projects = [
       {
         id: 'voice-personality',
         type: 'text-only',
-        title: 'Determining the Voice and Personality',
+        title: 'Determining the voice and personality',
         content: 'I designed and led multiple workshops with the team and product owner to determine the tone, voice, and, personality of the chatbot. Aligning everyone on shared goals, road map, and features.'
       },
       {
@@ -376,7 +376,7 @@ export const projects = [
   },
   {
     id: 'mail-migration',
-    title: 'Enterprise Mail Migration',
+    title: 'Enterprise mail migration',
     description: 'Designed the pilot that scaled to 300,000 employee email migrations—from Lotus Notes to Outlook',
     company: 'IBM',
     companyNote: 'Enterprise technology',
@@ -447,7 +447,7 @@ export const projects = [
           },
           {
             icon: 'fas fa-users',
-            title: 'Focus Group',
+            title: 'Focus group',
             content: 'I planned and conducted weekly focus groups with 5 - 10 users each cohort.'
           },
           {
@@ -555,7 +555,7 @@ export const projects = [
   },
   {
     id: 'blockchain',
-    title: 'Blockchain Application and Website',
+    title: 'Blockchain application and website',
     description: 'Streamlined developer onboarding for IBM Blockchain, achieving a 50% engagement rate.',
     company: 'IBM',
     companyNote: 'Enterprise technology',
@@ -582,7 +582,7 @@ export const projects = [
       {
         id: 'challenge-scale-metrics',
         type: 'text-only',
-        title: 'The Challenge',
+        title: 'The challenge',
         content: 'This project had two main goals. The first is to find a scaleable method for all IBM.com product teams to evaluate and improve their entire end-to-end journey against competitors. The second goal was testing and creating the right template and methods. I was tasked to **pilot a framework with IBM Blockchain**, one of our newer products. This laid the foundation for helping teams prioritize work based on user pain points, satisfaction, engagement, and ROI, while also improving the developer onboarding experience for IBM Blockchain.',
       },
       {
@@ -691,7 +691,7 @@ export const projects = [
       {
         id: 'official-program',
         type: 'text-side-by-side',
-        title: 'Official Journey Program',
+        title: 'Official journey program',
         content: "Today, the program is an official part of our design thinking process and is featured on our internal website."
       },
       {
@@ -725,7 +725,7 @@ export const projects = [
   {
     // A game, so the card opens it instead of a case study
     id: 'escape-room',
-    title: 'Escape Room',
+    title: 'Escape room',
     description: 'My first portfolio helps recruiters. This one traps them.',
     company: 'Personal',
     companyNote: 'Playable haunted portfolio',

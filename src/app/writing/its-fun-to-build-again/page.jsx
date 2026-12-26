@@ -1,9 +1,9 @@
 import BlogLayout from '@/components/Blog/BlogLayout';
 import { getPost } from '@/utils/getPost';
 
-const title = 'It’s Fun to Build Again';
+const title = 'It’s fun to build again';
 const description = 'My first portfolio helps recruiters. This one traps them.';
-const url = 'https://www.annanguyen.design/writing/same-room-17-months-apart';
+const url = 'https://www.annanguyen.design/writing/its-fun-to-build-again';
 const image = 'https://www.annanguyen.design/images/og-escape-room.jpg';
 
 export const metadata = {
@@ -22,7 +22,7 @@ export const metadata = {
 };
 
 export default async function SameRoomPost() {
-  const { frontmatter, content } = await getPost('same-room-17-months-apart');
+  const { frontmatter, content } = await getPost('its-fun-to-build-again');
 
   return (
     <BlogLayout 
